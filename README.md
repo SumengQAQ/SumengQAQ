@@ -37,4 +37,4 @@ sumeng := Profile{
 
 ## 项目
 
-[![backend-architecture-notes](https://github-readme-stats.vercel.app/api/pin/?username=SumengQAQ&repo=backend-architecture-notes&bg_color=2E3440&title_color=88C0D0&text_color=D8DEE9&icon_color=8FBCBB&hide_border=true)](https://github.com/SumengQAQ/backend-architecture-notes)
+[![backend-arctes](https://github-stats-extended.vercel.app/api/pin/?username=SumengQAQ&repo=backend-architecture-notes&bg_color=2E3440&title_color=88C0D0&text_color=D8DEE9&icon_color=8FBCBB&hide_border=true)](https://github.com/SumengQAQ/backend-architecture-notes)
